@@ -1,0 +1,5 @@
+{
+  "FLAVOR": "stg",
+  "API_BASE_URL": "https:&#x2F;&#x2F;s.example.com&#x2F;api&#x2F;v1",
+  "ENABLE_LOGGING": "true"
+}
